@@ -1,0 +1,61 @@
+    /*
+    01. Primitive Tokens
+    */
+
+:root {
+    /* Brand colors */
+    --color-midnight-navy:#192B36;
+    --color-ivory:#F5F0E6;
+    --color-mist-blue:#AEC6D5;
+    --color-deep-teal:#326B70;
+
+    /* Neutral colors */
+    --color-surface-light: #FFFDFA;
+    --color-border-light: #E0D9CC;
+    --color-muted-text: #596870;
+    --color-surface-dark: #253B47;
+    --color-border-dark: #38505D;
+    --color-sidebar-dark: #14232D;
+
+    /* Semantic colors */
+    --color-success:#527A61;
+    --color-warning:#A17D38;
+    --color-error:#A65353;
+    --color-information:#557D99;
+}
+
+    /*
+    02. Semantic Tokens - Light Theme
+    */
+
+:root {
+    color-scheme:light;
+
+    --color-background: var(--color-ivory);
+    --color-surface: var(--color-surface-light);
+    --color-border: var(--color-border-light);
+
+    --color-text-primary: var(--color-midnight-navy);
+    --color-text-secondary: var(--color-muted-text);
+
+    --color-accent: var(--color-deep-teal);
+    --color-sidebar: var(--color-midnight-navy);
+}
+
+    /*
+    03. Semantic Tokens - Dark Theme
+    */
+
+:root[data-theme="dark"]{
+    color-scheme:dark;
+
+    --color-background: var(--color-midnight-navy);
+    --color-surface: var(--color-surface-dark);
+    --color-border: var(--color-border-dark);
+
+    --color-text-primary: var(--color-ivory);
+    --color-text-secondary: var(--color-mist-blue);
+
+    --color-accent: var(--color-deep-teal);
+    --color-sidebar: var(--color-sidebar-dark);
+}
